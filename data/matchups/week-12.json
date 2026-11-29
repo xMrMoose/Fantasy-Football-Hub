@@ -706,14 +706,14 @@
             "status": null
           },
           {
-            "playerId": "5844",
+            "playerId": "12506",
             "slot": "TE",
             "starter": true,
             "points": 0,
             "status": null
           },
           {
-            "playerId": "9502",
+            "playerId": "5844",
             "slot": "FLEX",
             "starter": true,
             "points": 0,
@@ -741,13 +741,6 @@
             "status": null
           },
           {
-            "playerId": "12506",
-            "slot": "BN",
-            "starter": false,
-            "points": 0,
-            "status": null
-          },
-          {
             "playerId": "13276",
             "slot": "BN",
             "starter": false,
@@ -766,6 +759,13 @@
             "slot": "BN",
             "starter": false,
             "points": 12.6,
+            "status": null
+          },
+          {
+            "playerId": "9502",
+            "slot": "BN",
+            "starter": false,
+            "points": 0,
             "status": null
           }
         ]
