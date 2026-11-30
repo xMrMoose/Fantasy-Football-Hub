@@ -1680,14 +1680,14 @@
             "status": null
           },
           {
-            "playerId": "11610",
+            "playerId": "11783",
             "slot": "WR",
             "starter": true,
             "points": 0,
             "status": null
           },
           {
-            "playerId": "12518",
+            "playerId": "8210",
             "slot": "TE",
             "starter": true,
             "points": 0,
@@ -1715,7 +1715,7 @@
             "status": null
           },
           {
-            "playerId": "11783",
+            "playerId": "11610",
             "slot": "BN",
             "starter": false,
             "points": 0,
@@ -1736,14 +1736,14 @@
             "status": null
           },
           {
-            "playerId": "5045",
+            "playerId": "12518",
             "slot": "BN",
             "starter": false,
             "points": 0,
             "status": null
           },
           {
-            "playerId": "8210",
+            "playerId": "5045",
             "slot": "BN",
             "starter": false,
             "points": 0,
@@ -2423,13 +2423,6 @@
         "customPoints": null,
         "lineup": [
           {
-            "playerId": "11564",
-            "slot": "QB",
-            "starter": true,
-            "points": 0,
-            "status": null
-          },
-          {
             "playerId": "6813",
             "slot": "RB",
             "starter": true,
@@ -2444,7 +2437,7 @@
             "status": null
           },
           {
-            "playerId": "5859",
+            "playerId": "9754",
             "slot": "WR",
             "starter": true,
             "points": 0,
@@ -2500,6 +2493,13 @@
             "status": null
           },
           {
+            "playerId": "11564",
+            "slot": "BN",
+            "starter": false,
+            "points": 0,
+            "status": null
+          },
+          {
             "playerId": "5849",
             "slot": "BN",
             "starter": false,
@@ -2507,14 +2507,14 @@
             "status": null
           },
           {
-            "playerId": "8148",
+            "playerId": "5859",
             "slot": "BN",
             "starter": false,
             "points": 0,
             "status": null
           },
           {
-            "playerId": "9754",
+            "playerId": "8148",
             "slot": "BN",
             "starter": false,
             "points": 0,
