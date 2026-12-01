@@ -6,12 +6,12 @@
   "seeds": [
     {
       "seed": 1,
-      "teamId": "AFC-8",
+      "teamId": "AFC-1",
       "source": "auto"
     },
     {
       "seed": 2,
-      "teamId": "AFC-1",
+      "teamId": "AFC-8",
       "source": "auto"
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "seed": 6,
-      "teamId": "AFC-9",
+      "teamId": "AFC-7",
       "source": "auto"
     }
   ]
