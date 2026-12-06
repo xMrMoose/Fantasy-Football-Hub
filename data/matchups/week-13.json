@@ -776,7 +776,7 @@
         "customPoints": null,
         "lineup": [
           {
-            "playerId": "11563",
+            "playerId": "4984",
             "slot": "QB",
             "starter": true,
             "points": 0,
@@ -790,14 +790,14 @@
             "status": null
           },
           {
-            "playerId": "4199",
+            "playerId": "7611",
             "slot": "RB",
             "starter": true,
             "points": 0,
             "status": null
           },
           {
-            "playerId": "9487",
+            "playerId": "9488",
             "slot": "WR",
             "starter": true,
             "points": 0,
@@ -818,7 +818,7 @@
             "status": null
           },
           {
-            "playerId": "8146",
+            "playerId": "4199",
             "slot": "FLEX",
             "starter": true,
             "points": 0,
@@ -839,7 +839,7 @@
             "status": null
           },
           {
-            "playerId": "4984",
+            "playerId": "11563",
             "slot": "BN",
             "starter": false,
             "points": 0,
@@ -853,14 +853,14 @@
             "status": null
           },
           {
-            "playerId": "7611",
+            "playerId": "8146",
             "slot": "BN",
             "starter": false,
             "points": 0,
             "status": null
           },
           {
-            "playerId": "9488",
+            "playerId": "9487",
             "slot": "BN",
             "starter": false,
             "points": 0,
