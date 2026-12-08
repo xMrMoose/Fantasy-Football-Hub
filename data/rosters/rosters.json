@@ -1235,7 +1235,7 @@
       {
         "slot": "RB",
         "starter": true,
-        "playerId": "11586"
+        "playerId": "8138"
       },
       {
         "slot": "RB",
@@ -1260,7 +1260,7 @@
       {
         "slot": "FLEX",
         "starter": true,
-        "playerId": "8138"
+        "playerId": "9997"
       },
       {
         "slot": "K",
@@ -1271,6 +1271,11 @@
         "slot": "DEF",
         "starter": true,
         "playerId": "MIN"
+      },
+      {
+        "slot": "BN",
+        "starter": false,
+        "playerId": "11586"
       },
       {
         "slot": "BN",
@@ -1291,11 +1296,6 @@
         "slot": "BN",
         "starter": false,
         "playerId": "7523"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
-        "playerId": "9997"
       }
     ],
     "playerIds": [
@@ -1626,12 +1626,12 @@
       {
         "slot": "WR",
         "starter": true,
-        "playerId": "11783"
+        "playerId": "12499"
       },
       {
         "slot": "TE",
         "starter": true,
-        "playerId": "8210"
+        "playerId": "12518"
       },
       {
         "slot": "FLEX",
@@ -1641,7 +1641,7 @@
       {
         "slot": "K",
         "starter": true,
-        "playerId": "11533"
+        "playerId": null
       },
       {
         "slot": "DEF",
@@ -1651,17 +1651,17 @@
       {
         "slot": "BN",
         "starter": false,
+        "playerId": "11533"
+      },
+      {
+        "slot": "BN",
+        "starter": false,
+        "playerId": "11783"
+      },
+      {
+        "slot": "BN",
+        "starter": false,
         "playerId": "12469"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
-        "playerId": "12499"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
-        "playerId": "12518"
       },
       {
         "slot": "BN",
@@ -1672,6 +1672,11 @@
         "slot": "BN",
         "starter": false,
         "playerId": "5045"
+      },
+      {
+        "slot": "BN",
+        "starter": false,
+        "playerId": "8210"
       }
     ],
     "playerIds": [

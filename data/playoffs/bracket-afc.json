@@ -2,8 +2,8 @@
   "season": "2026",
   "conference": "AFC",
   "reseed": true,
-  "official": false,
-  "asOfWeek": 13,
+  "official": true,
+  "asOfWeek": 14,
   "hasPlayedGames": true,
   "matchups": [
     {
@@ -13,12 +13,12 @@
       "participants": [
         {
           "seed": 1,
-          "teamId": "AFC-1",
+          "teamId": "AFC-8",
           "score": null,
           "source": "bye"
         }
       ],
-      "winnerTeamId": "AFC-1",
+      "winnerTeamId": "AFC-8",
       "state": "scheduled",
       "provenance": "auto"
     },
@@ -29,12 +29,12 @@
       "participants": [
         {
           "seed": 2,
-          "teamId": "AFC-8",
+          "teamId": "AFC-1",
           "score": null,
           "source": "bye"
         }
       ],
-      "winnerTeamId": "AFC-8",
+      "winnerTeamId": "AFC-1",
       "state": "scheduled",
       "provenance": "auto"
     },
@@ -51,7 +51,7 @@
         },
         {
           "seed": 6,
-          "teamId": "AFC-7",
+          "teamId": "AFC-9",
           "score": null,
           "source": "auto"
         }

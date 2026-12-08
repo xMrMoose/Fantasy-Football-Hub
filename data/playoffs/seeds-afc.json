@@ -2,16 +2,16 @@
   "season": "2026",
   "conference": "AFC",
   "rulesVersion": "v1",
-  "lockedAt": null,
+  "lockedAt": "2026-12-08T08:13:26.245Z",
   "seeds": [
     {
       "seed": 1,
-      "teamId": "AFC-1",
+      "teamId": "AFC-8",
       "source": "auto"
     },
     {
       "seed": 2,
-      "teamId": "AFC-8",
+      "teamId": "AFC-1",
       "source": "auto"
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "seed": 6,
-      "teamId": "AFC-7",
+      "teamId": "AFC-9",
       "source": "auto"
     }
   ]
