@@ -21,7 +21,7 @@
             "status": null
           },
           {
-            "playerId": "9224",
+            "playerId": "11576",
             "slot": "RB",
             "starter": true,
             "points": 0,
@@ -49,7 +49,7 @@
             "status": null
           },
           {
-            "playerId": "8130",
+            "playerId": "2505",
             "slot": "TE",
             "starter": true,
             "points": 0,
@@ -91,21 +91,21 @@
             "status": null
           },
           {
-            "playerId": "11576",
-            "slot": "BN",
-            "starter": false,
-            "points": 0,
-            "status": null
-          },
-          {
-            "playerId": "11610",
-            "slot": "BN",
-            "starter": false,
-            "points": 0,
-            "status": null
-          },
-          {
             "playerId": "2133",
+            "slot": "BN",
+            "starter": false,
+            "points": 0,
+            "status": null
+          },
+          {
+            "playerId": "8130",
+            "slot": "BN",
+            "starter": false,
+            "points": 0,
+            "status": null
+          },
+          {
+            "playerId": "9224",
             "slot": "BN",
             "starter": false,
             "points": 0,
@@ -115,14 +115,14 @@
       },
       "teamB": {
         "teamId": "AFC-5",
-        "points": 8.4,
+        "points": 12.54,
         "customPoints": null,
         "lineup": [
           {
             "playerId": "1166",
             "slot": "QB",
             "starter": true,
-            "points": 7.4,
+            "points": 6.54,
             "status": null
           },
           {
@@ -171,7 +171,7 @@
             "playerId": "11792",
             "slot": "K",
             "starter": true,
-            "points": 1,
+            "points": 6,
             "status": null
           },
           {
@@ -229,7 +229,7 @@
       "state": "live",
       "teamA": {
         "teamId": "AFC-3",
-        "points": 10,
+        "points": 11,
         "customPoints": null,
         "lineup": [
           {
@@ -292,7 +292,7 @@
             "playerId": "MIN",
             "slot": "DEF",
             "starter": true,
-            "points": 10,
+            "points": 11,
             "status": null
           },
           {
@@ -327,7 +327,7 @@
             "playerId": "9756",
             "slot": "BN",
             "starter": false,
-            "points": 7.6,
+            "points": 10,
             "status": null
           }
         ]
@@ -553,7 +553,7 @@
       },
       "teamB": {
         "teamId": "AFC-7",
-        "points": 9.3,
+        "points": 11,
         "customPoints": null,
         "lineup": [
           {
@@ -567,7 +567,7 @@
             "playerId": "8408",
             "slot": "RB",
             "starter": true,
-            "points": 9.3,
+            "points": 11,
             "status": null
           },
           {
@@ -886,7 +886,7 @@
       "state": "live",
       "teamA": {
         "teamId": "NFC-2",
-        "points": 10,
+        "points": 11,
         "customPoints": null,
         "lineup": [
           {
@@ -949,7 +949,7 @@
             "playerId": "MIN",
             "slot": "DEF",
             "starter": true,
-            "points": 10,
+            "points": 11,
             "status": null
           },
           {
@@ -1196,7 +1196,7 @@
             "playerId": "8408",
             "slot": "BN",
             "starter": false,
-            "points": 9.3,
+            "points": 11,
             "status": null
           },
           {
@@ -1210,7 +1210,7 @@
       },
       "teamB": {
         "teamId": "NFC-6",
-        "points": 3.4,
+        "points": 7.5,
         "customPoints": null,
         "lineup": [
           {
@@ -1231,7 +1231,7 @@
             "playerId": "7611",
             "slot": "RB",
             "starter": true,
-            "points": 3.4,
+            "points": 7.5,
             "status": null
           },
           {
@@ -1739,14 +1739,14 @@
             "playerId": "8121",
             "slot": "BN",
             "starter": false,
-            "points": 6.9,
+            "points": 9.4,
             "status": null
           },
           {
             "playerId": "9756",
             "slot": "BN",
             "starter": false,
-            "points": 7.6,
+            "points": 10,
             "status": null
           }
         ]
