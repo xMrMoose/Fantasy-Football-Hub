@@ -404,7 +404,7 @@
       {
         "slot": "WR",
         "starter": true,
-        "playerId": "5846"
+        "playerId": "9997"
       },
       {
         "slot": "TE",
@@ -444,12 +444,12 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "9502"
+        "playerId": "5846"
       },
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "9997"
+        "playerId": "9502"
       }
     ],
     "playerIds": [
