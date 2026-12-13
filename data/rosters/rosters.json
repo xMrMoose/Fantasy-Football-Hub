@@ -394,7 +394,7 @@
       {
         "slot": "RB",
         "starter": true,
-        "playerId": "12495"
+        "playerId": "12469"
       },
       {
         "slot": "WR",
@@ -429,12 +429,12 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "13276"
+        "playerId": "12495"
       },
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "13337"
+        "playerId": "13276"
       },
       {
         "slot": "BN",
@@ -455,11 +455,11 @@
     "playerIds": [
       "1166",
       "11792",
+      "12469",
       "12490",
       "12495",
       "12506",
       "13276",
-      "13337",
       "5844",
       "5846",
       "6801",
@@ -1636,17 +1636,17 @@
       {
         "slot": "FLEX",
         "starter": true,
-        "playerId": "8150"
+        "playerId": "12469"
       },
       {
         "slot": "K",
         "starter": true,
-        "playerId": null
+        "playerId": "12185"
       },
       {
         "slot": "DEF",
         "starter": true,
-        "playerId": null
+        "playerId": "CHI"
       },
       {
         "slot": "BN",
@@ -1656,12 +1656,7 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "12185"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
-        "playerId": "12469"
+        "playerId": "12492"
       },
       {
         "slot": "BN",
@@ -1671,32 +1666,27 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "5045"
+        "playerId": "8150"
       },
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "8210"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
-        "playerId": "CHI"
+        "playerId": "8205"
       }
     ],
     "playerIds": [
       "11783",
       "12185",
       "12469",
+      "12492",
       "12499",
       "12518",
       "13394",
       "4984",
-      "5045",
       "7594",
       "7611",
       "8150",
-      "8210",
+      "8205",
       "9488",
       "CHI"
     ]
