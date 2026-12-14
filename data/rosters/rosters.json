@@ -884,7 +884,7 @@
       {
         "slot": "FLEX",
         "starter": true,
-        "playerId": "7588"
+        "playerId": "10213"
       },
       {
         "slot": "K",
@@ -899,17 +899,17 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "12483"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
         "playerId": "13346"
       },
       {
         "slot": "BN",
         "starter": false,
         "playerId": "4017"
+      },
+      {
+        "slot": "BN",
+        "starter": false,
+        "playerId": "7588"
       },
       {
         "slot": "BN",
@@ -923,7 +923,7 @@
       }
     ],
     "playerIds": [
-      "12483",
+      "10213",
       "12526",
       "13346",
       "4017",
