@@ -384,7 +384,7 @@
       {
         "slot": "QB",
         "starter": true,
-        "playerId": "1166"
+        "playerId": "9228"
       },
       {
         "slot": "RB",
@@ -394,7 +394,7 @@
       {
         "slot": "RB",
         "starter": true,
-        "playerId": "12469"
+        "playerId": "12490"
       },
       {
         "slot": "WR",
@@ -414,7 +414,7 @@
       {
         "slot": "FLEX",
         "starter": true,
-        "playerId": "12490"
+        "playerId": "12469"
       },
       {
         "slot": "K",
@@ -429,12 +429,12 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "12495"
+        "playerId": "12489"
       },
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "13276"
+        "playerId": "12495"
       },
       {
         "slot": "BN",
@@ -449,22 +449,22 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "9502"
+        "playerId": "9506"
       }
     ],
     "playerIds": [
-      "1166",
       "11792",
       "12469",
+      "12489",
       "12490",
       "12495",
       "12506",
-      "13276",
       "5844",
       "5846",
       "6801",
       "9221",
-      "9502",
+      "9228",
+      "9506",
       "9997",
       "CIN"
     ]
@@ -1230,7 +1230,7 @@
       {
         "slot": "QB",
         "starter": true,
-        "playerId": "3163"
+        "playerId": "12522"
       },
       {
         "slot": "RB",
@@ -1250,37 +1250,27 @@
       {
         "slot": "WR",
         "starter": true,
-        "playerId": "7525"
+        "playerId": "8167"
       },
       {
         "slot": "TE",
         "starter": true,
-        "playerId": "9484"
+        "playerId": "7600"
       },
       {
         "slot": "FLEX",
         "starter": true,
-        "playerId": "8167"
+        "playerId": "11586"
       },
       {
         "slot": "K",
         "starter": true,
-        "playerId": "6083"
+        "playerId": "5119"
       },
       {
         "slot": "DEF",
         "starter": true,
-        "playerId": "MIN"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
-        "playerId": "11586"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
-        "playerId": "11729"
+        "playerId": "KC"
       },
       {
         "slot": "BN",
@@ -1295,23 +1285,33 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "7523"
+        "playerId": "3163"
+      },
+      {
+        "slot": "BN",
+        "starter": false,
+        "playerId": "7525"
+      },
+      {
+        "slot": "BN",
+        "starter": false,
+        "playerId": "MIN"
       }
     ],
     "playerIds": [
       "11586",
-      "11729",
+      "12522",
       "13298",
       "13337",
       "3163",
-      "6083",
-      "7523",
+      "5119",
       "7525",
+      "7600",
       "8138",
       "8151",
       "8167",
-      "9484",
       "9997",
+      "KC",
       "MIN"
     ]
   },
@@ -1997,7 +1997,7 @@
       {
         "slot": "RB",
         "starter": true,
-        "playerId": "8155"
+        "playerId": "9224"
       },
       {
         "slot": "WR",
@@ -2017,7 +2017,7 @@
       {
         "slot": "FLEX",
         "starter": true,
-        "playerId": "9224"
+        "playerId": "8155"
       },
       {
         "slot": "K",
@@ -2141,7 +2141,7 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "5849"
+        "playerId": "12524"
       },
       {
         "slot": "BN",
@@ -2160,7 +2160,7 @@
       "11564",
       "11632",
       "11786",
-      "5849",
+      "12524",
       "5859",
       "6813",
       "7543",
