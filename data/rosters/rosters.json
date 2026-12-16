@@ -1987,7 +1987,7 @@
       {
         "slot": "QB",
         "starter": true,
-        "playerId": "4943"
+        "playerId": "9228"
       },
       {
         "slot": "RB",
@@ -2017,7 +2017,7 @@
       {
         "slot": "FLEX",
         "starter": true,
-        "playerId": "12512"
+        "playerId": "9224"
       },
       {
         "slot": "K",
@@ -2032,6 +2032,11 @@
       {
         "slot": "BN",
         "starter": false,
+        "playerId": "12512"
+      },
+      {
+        "slot": "BN",
+        "starter": false,
         "playerId": "12540"
       },
       {
@@ -2042,12 +2047,7 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "9224"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
-        "playerId": "9228"
+        "playerId": "4943"
       },
       {
         "slot": "BN",
@@ -2096,7 +2096,7 @@
       {
         "slot": "WR",
         "starter": true,
-        "playerId": "9754"
+        "playerId": "8148"
       },
       {
         "slot": "WR",
@@ -2151,7 +2151,7 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "8148"
+        "playerId": "9754"
       }
     ],
     "playerIds": [
