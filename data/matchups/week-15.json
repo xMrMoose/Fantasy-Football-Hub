@@ -2111,7 +2111,7 @@
             "status": null
           },
           {
-            "playerId": "12514",
+            "playerId": "6786",
             "slot": "WR",
             "starter": true,
             "points": 0,
@@ -2160,6 +2160,13 @@
             "status": null
           },
           {
+            "playerId": "12514",
+            "slot": "BN",
+            "starter": false,
+            "points": 0,
+            "status": null
+          },
+          {
             "playerId": "13276",
             "slot": "BN",
             "starter": false,
@@ -2168,13 +2175,6 @@
           },
           {
             "playerId": "13301",
-            "slot": "BN",
-            "starter": false,
-            "points": 0,
-            "status": null
-          },
-          {
-            "playerId": "6786",
             "slot": "BN",
             "starter": false,
             "points": 0,
@@ -2528,6 +2528,13 @@
         "customPoints": null,
         "lineup": [
           {
+            "playerId": "12524",
+            "slot": "QB",
+            "starter": true,
+            "points": 0,
+            "status": null
+          },
+          {
             "playerId": "6813",
             "slot": "RB",
             "starter": true,
@@ -2563,7 +2570,7 @@
             "status": null
           },
           {
-            "playerId": "7567",
+            "playerId": "9754",
             "slot": "FLEX",
             "starter": true,
             "points": 0,
@@ -2605,13 +2612,6 @@
             "status": null
           },
           {
-            "playerId": "12524",
-            "slot": "BN",
-            "starter": false,
-            "points": 0,
-            "status": null
-          },
-          {
             "playerId": "5859",
             "slot": "BN",
             "starter": false,
@@ -2619,7 +2619,7 @@
             "status": null
           },
           {
-            "playerId": "9754",
+            "playerId": "7567",
             "slot": "BN",
             "starter": false,
             "points": 0,
