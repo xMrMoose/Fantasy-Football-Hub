@@ -932,7 +932,7 @@
             "status": null
           },
           {
-            "playerId": "12469",
+            "playerId": "9506",
             "slot": "FLEX",
             "starter": true,
             "points": 0,
@@ -949,6 +949,13 @@
             "playerId": "CIN",
             "slot": "DEF",
             "starter": true,
+            "points": 0,
+            "status": null
+          },
+          {
+            "playerId": "12469",
+            "slot": "BN",
+            "starter": false,
             "points": 0,
             "status": null
           },
@@ -975,13 +982,6 @@
           },
           {
             "playerId": "5846",
-            "slot": "BN",
-            "starter": false,
-            "points": 0,
-            "status": null
-          },
-          {
-            "playerId": "9506",
             "slot": "BN",
             "starter": false,
             "points": 0,
@@ -1878,7 +1878,7 @@
             "status": null
           },
           {
-            "playerId": "11584",
+            "playerId": "12533",
             "slot": "RB",
             "starter": true,
             "points": 0,
@@ -1899,7 +1899,7 @@
             "status": null
           },
           {
-            "playerId": "8144",
+            "playerId": "8137",
             "slot": "WR",
             "starter": true,
             "points": 0,
@@ -1913,7 +1913,7 @@
             "status": null
           },
           {
-            "playerId": "8137",
+            "playerId": "8144",
             "slot": "FLEX",
             "starter": true,
             "points": 0,
@@ -1934,7 +1934,7 @@
             "status": null
           },
           {
-            "playerId": "12533",
+            "playerId": "11584",
             "slot": "BN",
             "starter": false,
             "points": 0,
