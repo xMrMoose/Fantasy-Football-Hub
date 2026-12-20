@@ -1,36 +1,5 @@
 [
   {
-    "runId": "run-1792540437404",
-    "startedAt": "2026-10-20T23:53:57.404Z",
-    "finishedAt": "2026-10-20T23:54:00.334Z",
-    "success": true,
-    "leagues": {
-      "afc": {
-        "status": "ok",
-        "rosterCount": 12,
-        "rawHash": "426439d8",
-        "error": null
-      },
-      "nfc": {
-        "status": "ok",
-        "rosterCount": 12,
-        "rawHash": "8fe78d2d",
-        "error": null
-      }
-    },
-    "warnings": [],
-    "errors": [],
-    "weeksUpdated": [
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-    ]
-  },
-  {
     "runId": "run-1792558263956",
     "startedAt": "2026-10-21T04:51:03.956Z",
     "finishedAt": "2026-10-21T04:51:10.226Z",
@@ -5598,6 +5567,31 @@
     "runId": "run-1797791098426",
     "startedAt": "2026-12-20T18:24:58.426Z",
     "finishedAt": "2026-12-20T18:25:05.608Z",
+    "success": true,
+    "leagues": {
+      "afc": {
+        "status": "ok",
+        "rosterCount": 12,
+        "rawHash": "2b14d2f8",
+        "error": null
+      },
+      "nfc": {
+        "status": "ok",
+        "rosterCount": 12,
+        "rawHash": "637099c3",
+        "error": null
+      }
+    },
+    "warnings": [],
+    "errors": [],
+    "weeksUpdated": [
+      15
+    ]
+  },
+  {
+    "runId": "run-1797805530958",
+    "startedAt": "2026-12-20T22:25:30.958Z",
+    "finishedAt": "2026-12-20T22:25:38.131Z",
     "success": true,
     "leagues": {
       "afc": {
