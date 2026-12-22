@@ -5,7 +5,10 @@
   "afcChampionTeamId": null,
   "nfcChampionTeamId": null,
   "lineupSnapshot": null,
-  "scores": { "afc": null, "nfc": null },
+  "scores": {
+    "afc": null,
+    "nfc": null
+  },
   "winnerTeamId": null,
   "lastUpdated": null,
   "overrideHistory": [],

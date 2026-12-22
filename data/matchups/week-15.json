@@ -7,7 +7,7 @@
       "conference": "AFC",
       "sourceLeagueId": "1398855181952667648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "AFC-1",
         "points": 103.78,
@@ -87,7 +87,7 @@
             "playerId": "3214",
             "slot": "BN",
             "starter": false,
-            "points": 2,
+            "points": 15,
             "status": null
           },
           {
@@ -115,7 +115,7 @@
       },
       "teamB": {
         "teamId": "AFC-10",
-        "points": 119.1,
+        "points": 146.2,
         "customPoints": null,
         "lineup": [
           {
@@ -164,7 +164,7 @@
             "playerId": "8151",
             "slot": "FLEX",
             "starter": true,
-            "points": -0.3,
+            "points": 24.8,
             "status": null
           },
           {
@@ -178,7 +178,7 @@
             "playerId": "KC",
             "slot": "DEF",
             "starter": true,
-            "points": 4,
+            "points": 6,
             "status": null
           },
           {
@@ -226,7 +226,7 @@
       "conference": "AFC",
       "sourceLeagueId": "1398855181952667648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "AFC-2",
         "points": 58,
@@ -334,7 +334,7 @@
       },
       "teamB": {
         "teamId": "AFC-9",
-        "points": 113.64,
+        "points": 116.34,
         "customPoints": null,
         "lineup": [
           {
@@ -362,7 +362,7 @@
             "playerId": "10229",
             "slot": "WR",
             "starter": true,
-            "points": 0,
+            "points": 2.7,
             "status": null
           },
           {
@@ -445,7 +445,7 @@
       "conference": "AFC",
       "sourceLeagueId": "1398855181952667648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "AFC-3",
         "points": 73.3,
@@ -553,7 +553,7 @@
       },
       "teamB": {
         "teamId": "AFC-7",
-        "points": 98.1,
+        "points": 107.7,
         "customPoints": null,
         "lineup": [
           {
@@ -595,7 +595,7 @@
             "playerId": "1466",
             "slot": "TE",
             "starter": true,
-            "points": 1.6,
+            "points": 11.2,
             "status": null
           },
           {
@@ -644,7 +644,7 @@
             "playerId": "4046",
             "slot": "BN",
             "starter": false,
-            "points": 0.24,
+            "points": 6.46,
             "status": null
           },
           {
@@ -664,7 +664,7 @@
       "conference": "AFC",
       "sourceLeagueId": "1398855181952667648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "AFC-4",
         "points": 99.48,
@@ -883,7 +883,7 @@
       "conference": "AFC",
       "sourceLeagueId": "1398855181952667648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "AFC-5",
         "points": 150.3,
@@ -991,7 +991,7 @@
       },
       "teamB": {
         "teamId": "AFC-8",
-        "points": 95.34,
+        "points": 110.74,
         "customPoints": null,
         "lineup": [
           {
@@ -1012,7 +1012,7 @@
             "playerId": "7611",
             "slot": "RB",
             "starter": true,
-            "points": 1,
+            "points": 16.4,
             "status": null
           },
           {
@@ -1089,7 +1089,7 @@
             "playerId": "9500",
             "slot": "BN",
             "starter": false,
-            "points": 0,
+            "points": 1.6,
             "status": null
           }
         ]
@@ -1102,10 +1102,10 @@
       "conference": "AFC",
       "sourceLeagueId": "1398855181952667648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "AFC-6",
-        "points": 81.74,
+        "points": 83.94,
         "customPoints": null,
         "lineup": [
           {
@@ -1140,7 +1140,7 @@
             "playerId": "11624",
             "slot": "WR",
             "starter": true,
-            "points": 0,
+            "points": 2.2,
             "status": null
           },
           {
@@ -1313,7 +1313,7 @@
           }
         ]
       },
-      "winnerTeamId": "AFC-11",
+      "winnerTeamId": "AFC-6",
       "customPointsUsed": false
     },
     {
@@ -1321,7 +1321,7 @@
       "conference": "NFC",
       "sourceLeagueId": "1398856149637275648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "NFC-1",
         "points": 110.64,
@@ -1429,7 +1429,7 @@
       },
       "teamB": {
         "teamId": "NFC-6",
-        "points": 143.24,
+        "points": 158.64,
         "customPoints": null,
         "lineup": [
           {
@@ -1478,7 +1478,7 @@
             "playerId": "7611",
             "slot": "FLEX",
             "starter": true,
-            "points": 1,
+            "points": 16.4,
             "status": null
           },
           {
@@ -1540,10 +1540,10 @@
       "conference": "NFC",
       "sourceLeagueId": "1398856149637275648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "NFC-2",
-        "points": 103.76,
+        "points": 130.86,
         "customPoints": null,
         "lineup": [
           {
@@ -1564,7 +1564,7 @@
             "playerId": "8151",
             "slot": "RB",
             "starter": true,
-            "points": -0.3,
+            "points": 24.8,
             "status": null
           },
           {
@@ -1606,7 +1606,7 @@
             "playerId": "KC",
             "slot": "DEF",
             "starter": true,
-            "points": 4,
+            "points": 6,
             "status": null
           },
           {
@@ -1620,7 +1620,7 @@
             "playerId": "13337",
             "slot": "BN",
             "starter": false,
-            "points": 0,
+            "points": 1.9,
             "status": null
           },
           {
@@ -1751,7 +1751,7 @@
           }
         ]
       },
-      "winnerTeamId": "NFC-3",
+      "winnerTeamId": "NFC-2",
       "customPointsUsed": false
     },
     {
@@ -1759,7 +1759,7 @@
       "conference": "NFC",
       "sourceLeagueId": "1398856149637275648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "NFC-4",
         "points": 142.54,
@@ -1944,7 +1944,7 @@
             "playerId": "1466",
             "slot": "BN",
             "starter": false,
-            "points": 1.6,
+            "points": 11.2,
             "status": null
           },
           {
@@ -1978,7 +1978,7 @@
       "conference": "NFC",
       "sourceLeagueId": "1398856149637275648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "NFC-5",
         "points": 129.84,
@@ -2051,7 +2051,7 @@
             "playerId": "11624",
             "slot": "BN",
             "starter": false,
-            "points": 0,
+            "points": 2.2,
             "status": null
           },
           {
@@ -2072,7 +2072,7 @@
             "playerId": "4046",
             "slot": "BN",
             "starter": false,
-            "points": 0.24,
+            "points": 6.46,
             "status": null
           },
           {
@@ -2086,7 +2086,7 @@
       },
       "teamB": {
         "teamId": "NFC-9",
-        "points": 72,
+        "points": 73.6,
         "customPoints": null,
         "lineup": [
           {
@@ -2135,7 +2135,7 @@
             "playerId": "9500",
             "slot": "FLEX",
             "starter": true,
-            "points": 0,
+            "points": 1.6,
             "status": null
           },
           {
@@ -2197,7 +2197,7 @@
       "conference": "NFC",
       "sourceLeagueId": "1398856149637275648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "NFC-8",
         "points": 64.4,
@@ -2305,7 +2305,7 @@
       },
       "teamB": {
         "teamId": "NFC-12",
-        "points": 76.48,
+        "points": 79.18,
         "customPoints": null,
         "lineup": [
           {
@@ -2340,7 +2340,7 @@
             "playerId": "10229",
             "slot": "WR",
             "starter": true,
-            "points": 0,
+            "points": 2.7,
             "status": null
           },
           {
@@ -2396,7 +2396,7 @@
             "playerId": "8121",
             "slot": "BN",
             "starter": false,
-            "points": 0,
+            "points": 5.7,
             "status": null
           },
           {
@@ -2416,7 +2416,7 @@
       "conference": "NFC",
       "sourceLeagueId": "1398856149637275648",
       "week": 15,
-      "state": "live",
+      "state": "final",
       "teamA": {
         "teamId": "NFC-10",
         "points": 116.2,
