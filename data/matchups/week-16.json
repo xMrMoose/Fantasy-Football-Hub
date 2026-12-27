@@ -229,14 +229,14 @@
       "state": "live",
       "teamA": {
         "teamId": "AFC-4",
-        "points": 10,
+        "points": 44.48,
         "customPoints": null,
         "lineup": [
           {
             "playerId": "6770",
             "slot": "QB",
             "starter": true,
-            "points": 0,
+            "points": 21.48,
             "status": null
           },
           {
@@ -285,7 +285,7 @@
             "playerId": "7839",
             "slot": "K",
             "starter": true,
-            "points": 0,
+            "points": 13,
             "status": null
           },
           {
@@ -334,7 +334,7 @@
       },
       "teamB": {
         "teamId": "AFC-6",
-        "points": 12.3,
+        "points": 33.6,
         "customPoints": null,
         "lineup": [
           {
@@ -376,7 +376,7 @@
             "playerId": "12518",
             "slot": "TE",
             "starter": true,
-            "points": 0,
+            "points": 21.3,
             "status": null
           },
           {
@@ -437,7 +437,7 @@
           }
         ]
       },
-      "winnerTeamId": "AFC-6",
+      "winnerTeamId": "AFC-4",
       "customPointsUsed": false
     },
     {
@@ -448,7 +448,7 @@
       "state": "live",
       "teamA": {
         "teamId": "AFC-5",
-        "points": 0,
+        "points": 20.3,
         "customPoints": null,
         "lineup": [
           {
@@ -476,7 +476,7 @@
             "playerId": "6801",
             "slot": "WR",
             "starter": true,
-            "points": 0,
+            "points": 7.3,
             "status": null
           },
           {
@@ -511,7 +511,7 @@
             "playerId": "CIN",
             "slot": "DEF",
             "starter": true,
-            "points": 0,
+            "points": 13,
             "status": null
           },
           {
@@ -553,7 +553,7 @@
       },
       "teamB": {
         "teamId": "AFC-10",
-        "points": 28.06,
+        "points": 41.56,
         "customPoints": null,
         "lineup": [
           {
@@ -567,7 +567,7 @@
             "playerId": "6813",
             "slot": "RB",
             "starter": true,
-            "points": 0,
+            "points": 13.5,
             "status": null
           },
           {
@@ -991,7 +991,7 @@
       },
       "teamB": {
         "teamId": "NFC-3",
-        "points": 18.1,
+        "points": 31.1,
         "customPoints": null,
         "lineup": [
           {
@@ -1054,7 +1054,7 @@
             "playerId": "CIN",
             "slot": "DEF",
             "starter": true,
-            "points": 0,
+            "points": 13,
             "status": null
           },
           {
@@ -1094,7 +1094,7 @@
           }
         ]
       },
-      "winnerTeamId": "NFC-1",
+      "winnerTeamId": "NFC-3",
       "customPointsUsed": false
     },
     {
@@ -1210,7 +1210,7 @@
       },
       "teamB": {
         "teamId": "NFC-6",
-        "points": 86.44,
+        "points": 111.74,
         "customPoints": null,
         "lineup": [
           {
@@ -1252,7 +1252,7 @@
             "playerId": "12518",
             "slot": "TE",
             "starter": true,
-            "points": 0,
+            "points": 21.3,
             "status": null
           },
           {
@@ -1266,7 +1266,7 @@
             "playerId": "12185",
             "slot": "K",
             "starter": true,
-            "points": 0,
+            "points": 4,
             "status": null
           },
           {
@@ -1506,14 +1506,14 @@
             "playerId": "6770",
             "slot": "BN",
             "starter": false,
-            "points": 0,
+            "points": 21.48,
             "status": null
           },
           {
             "playerId": "6801",
             "slot": "BN",
             "starter": false,
-            "points": 0,
+            "points": 7.3,
             "status": null
           },
           {
