@@ -1656,36 +1656,36 @@
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "12469"
-      },
-      {
-        "slot": "BN",
-        "starter": false,
         "playerId": "12499"
       },
       {
         "slot": "BN",
         "starter": false,
-        "playerId": "13394"
+        "playerId": "13296"
       },
       {
         "slot": "BN",
         "starter": false,
         "playerId": "8150"
+      },
+      {
+        "slot": "BN",
+        "starter": false,
+        "playerId": "8154"
       }
     ],
     "playerIds": [
       "11783",
       "12185",
-      "12469",
       "12492",
       "12499",
       "12518",
-      "13394",
+      "13296",
       "4984",
       "7594",
       "7611",
       "8150",
+      "8154",
       "9488",
       "9506",
       "GB"
