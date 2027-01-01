@@ -1,35 +1,5 @@
 [
   {
-    "runId": "run-1793235533008",
-    "startedAt": "2026-10-29T00:58:53.008Z",
-    "finishedAt": "2026-10-29T00:59:01.369Z",
-    "success": true,
-    "leagues": {
-      "afc": {
-        "status": "ok",
-        "rosterCount": 12,
-        "rawHash": "290c3b8a",
-        "error": null
-      },
-      "nfc": {
-        "status": "ok",
-        "rosterCount": 12,
-        "rawHash": "faccfa6a",
-        "error": null
-      }
-    },
-    "warnings": [],
-    "errors": [],
-    "weeksUpdated": [
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-    ]
-  },
-  {
     "runId": "run-1793257676506",
     "startedAt": "2026-10-29T07:07:56.506Z",
     "finishedAt": "2026-10-29T07:08:03.280Z",
@@ -5446,6 +5416,32 @@
     "runId": "run-1798742878027",
     "startedAt": "2026-12-31T18:47:58.027Z",
     "finishedAt": "2026-12-31T18:48:09.489Z",
+    "success": true,
+    "leagues": {
+      "afc": {
+        "status": "ok",
+        "rosterCount": 12,
+        "rawHash": "7fe8e743",
+        "error": null
+      },
+      "nfc": {
+        "status": "ok",
+        "rosterCount": 12,
+        "rawHash": "9a4ad9f1",
+        "error": null
+      }
+    },
+    "warnings": [
+      "AFC week 17: 12 unpaired matchup entries (bye weeks expected to be 1).",
+      "NFC week 17: 12 unpaired matchup entries (bye weeks expected to be 1)."
+    ],
+    "errors": [],
+    "weeksUpdated": []
+  },
+  {
+    "runId": "run-1798763920944",
+    "startedAt": "2027-01-01T00:38:40.944Z",
+    "finishedAt": "2027-01-01T00:38:48.467Z",
     "success": true,
     "leagues": {
       "afc": {
